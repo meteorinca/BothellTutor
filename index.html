@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nila STEM Tutoring | Book a Session</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-wash"></div>
+  <header class="nav">
+    <div class="brand">
+      <div class="brand-mark">NST</div>
+      <div class="brand-text">
+        <div class="brand-name">Nila STEM Tutoring</div>
+        <div class="brand-sub">Bothell | Kirkland | Online</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#calendar">Book a session</a>
+      <a href="#locations">Locations</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="ghost-btn">Log in</button>
+      <button class="primary-btn ghostless" id="nav-cta">Book a session</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="pill accent">Nila STEM Tutoring</div>
+        <h1>Book a session in Bothell, Kirkland, or online.</h1>
+        <p class="lede" id="subjects">
+          Physics, calculus, robotics, programming, and competition math for Eastside students. In-person sessions in Bothell and Kirkland, or online.
+        </p>
+        <div class="pill">About</div>
+        <p class="lede">
+          Seattle-area STEM tutoring taught by an engineer with real lab and robotics experience. Lessons focus on clear thinking, curiosity, and strong problem-solving skills.
+        </p>
+        <div class="eyebrow">What you get</div>
+        <div class="checklist">
+          <div class="check-item">- Dedicated tutor with NASA experience</div>
+          <div class="check-item">- 1:1 or small pod sessions</div>
+          <div class="check-item">- Custom study plans matched to each student</div>
+          <div class="check-item">- Hands-on examples from real engineering work</div>
+        </div>
+        <div class="eyebrow">Subjects offered</div>
+        <div class="subjects">
+          <span>Physics AP / IB</span>
+          <span>Calculus & Pre-Calc</span>
+          <span>Robotics</span>
+          <span>Programming</span>
+          <span>Competition math</span>
+        </div>
+        <div class="trust-row">
+          <div class="trust-label">Trusted by families across the Eastside</div>
+          <div class="trust-logos">
+            <img src="assets/trust-capterra.png" alt="Capterra placeholder logo">
+            <img src="assets/trust-getapp.png" alt="GetApp placeholder logo">
+            <img src="assets/trust-g2.png" alt="G2 placeholder logo">
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-column">
+        <div class="hero-photo">
+          <img src="assets/hero-stem-family.jpg" alt="Parent and student working with a STEM tutor">
+        </div>
+        <section class="booking-card" id="calendar">
+          <div class="card-top">
+            <div class="tutor">
+              <img class="avatar" src="assets/tutor-portrait.png" alt="Nila STEM tutor">
+              <div>
+                <div class="eyebrow">Lead tutor</div>
+                <div class="tutor-name">Nila (NST)</div>
+                <div class="muted small">Engineer | NASA experience | Robotics & lab projects</div>
+              </div>
+            </div>
+            <select id="session-type" aria-label="Choose session type">
+              <option>60 min STEM tutoring</option>
+              <option>90 min lab prep</option>
+              <option>Exam prep strategy call</option>
+            </select>
+          </div>
+
+          <div class="bar-row" id="locations">
+            <div class="location-tags">
+              <span class="chip active">Bothell</span>
+              <span class="chip">Kirkland</span>
+              <span class="chip">Online</span>
+            </div>
+            <div class="calendar-nav">
+              <button id="prev-month" class="nav-btn" aria-label="Previous month">&lt;</button>
+              <div id="month-label" class="month-label"></div>
+              <button id="next-month" class="nav-btn" aria-label="Next month">&gt;</button>
+            </div>
+          </div>
+
+          <div class="calendar" id="calendar-grid" aria-label="Calendar grid"></div>
+
+          <div class="legend">
+            <span class="dot available"></span> Available
+            <span class="dot busy"></span> Full
+            <span class="dot today"></span> Today
+          </div>
+
+          <div class="slots">
+            <div class="slot-header">
+              <div>
+                <div class="eyebrow">Select a time</div>
+                <div class="slot-date" id="selected-date"></div>
+              </div>
+              <div class="muted tiny">Requests from up to 3 parents stay pending until you approve.</div>
+            </div>
+            <div class="slot-list" id="slot-list"></div>
+            <button class="primary-btn full" id="cta-btn">Book a session</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div>
+      Need a custom plan for AP/IB or competition prep? Add your preferred contact here (email/phone) and we'll reach back.
+    </div>
+    <div class="foot-chips">
+      <span class="chip soft">Seattle area</span>
+      <span class="chip soft">Bothell</span>
+      <span class="chip soft">Kirkland</span>
+      <span class="chip soft">Online</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
